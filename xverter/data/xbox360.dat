@@ -3,9 +3,9 @@
 <datafile>
 	<header>
 		<name>Microsoft - Xbox 360</name>
-		<description>Microsoft - Xbox 360 - Datfile (3742) (2026-11-16 13-21-51)</description>
-		<version>2026-11-16 13-21-51</version>
-		<date>2026-11-16 13-21-51</date>
+		<description>Microsoft - Xbox 360 - Datfile (3745) (2026-11-22 08-48-58)</description>
+		<version>2026-11-22 08-48-58</version>
+		<date>2026-11-22 08-48-58</date>
 		<author>redump.info</author>
 		<homepage>redump.info</homepage>
 		<url>https://redump.info/</url>
@@ -2822,11 +2822,11 @@
 		<description>Call of Duty: Ghosts (Brazil) (Disco 1) (Disco do Jogo)</description>
 		<rom name="Call of Duty - Ghosts (Brazil) (Disco 1) (Disco do Jogo).iso" size="8738846720" crc="5e8a0424" md5="2d93e80a7234b7d2f46a1745466b6fa1" sha1="2ad487fb5e4144a32be7eeb3c93eb1980fcd2a14"/>
 	</game>
-	<game name="Call of Duty - Ghosts (France) (Disc 1) (Disque de Jeu)" id="98318">
+	<game name="Call of Duty - Ghosts (France, Canada) (Disc 1) (Disque de Jeu)" id="98318">
 		<category>Games</category>
 		<serial>AV-2300</serial>
-		<description>Call of Duty: Ghosts (France) (Disc 1) (Disque de Jeu)</description>
-		<rom name="Call of Duty - Ghosts (France) (Disc 1) (Disque de Jeu).iso" size="8738846720" crc="74414456" md5="4a1b5126ddb3b6d9eea7454311d67e59" sha1="9f495750f9bd63b5b6e3e775fd028196153d0ef7"/>
+		<description>Call of Duty: Ghosts (France, Canada) (Disc 1) (Disque de Jeu)</description>
+		<rom name="Call of Duty - Ghosts (France, Canada) (Disc 1) (Disque de Jeu).iso" size="8738846720" crc="74414456" md5="4a1b5126ddb3b6d9eea7454311d67e59" sha1="9f495750f9bd63b5b6e3e775fd028196153d0ef7"/>
 	</game>
 	<game name="Call of Duty - Ghosts (Germany) (Disc 1) (Spieldisc)" id="73221">
 		<category>Games</category>
@@ -4836,6 +4836,12 @@
 		<description>Diablo III: Reaper of Souls: Ultimate Evil Edition (Brazil)</description>
 		<rom name="Diablo III - Reaper of Souls - Ultimate Evil Edition (Brazil).iso" size="8738846720" crc="4389d977" md5="f39dcb7bdb3c2d467939921ed1924166" sha1="ce677100ae016c6a9906e18415161df29f54e8ac"/>
 	</game>
+	<game name="Diablo III - Reaper of Souls - Ultimate Evil Edition (France)" id="140427">
+		<category>Games</category>
+		<serial>9O-2004</serial>
+		<description>Diablo III: Reaper of Souls: Ultimate Evil Edition (France)</description>
+		<rom name="Diablo III - Reaper of Souls - Ultimate Evil Edition (France).iso" size="8738846720" crc="477121bb" md5="6a4be6459fade68a63ac8defb78e75c2" sha1="1d32cb357bea493e92c4c2f0268c3154da78a170"/>
+	</game>
 	<game name="Diablo III - Reaper of Souls - Ultimate Evil Edition (Germany)" id="72668">
 		<category>Games</category>
 		<serial>9O-2004</serial>
@@ -4991,6 +4997,12 @@
 		<serial>BV-2014</serial>
 		<description>Disney Bolt (Europe) (En,Es,It)</description>
 		<rom name="Disney Bolt (Europe) (En,Es,It).iso" size="7835492352" crc="790a30c9" md5="6e3958fa8a4ee6322114c9806d12fa5b" sha1="f8110cf664997ab001937c0caee579759c2b47a9"/>
+	</game>
+	<game name="Disney Bolt (Europe) (Fr,De,Nl)" id="140414">
+		<category>Games</category>
+		<serial>BV-2014</serial>
+		<description>Disney Bolt (Europe) (Fr,De,Nl)</description>
+		<rom name="Disney Bolt (Europe) (Fr,De,Nl).iso" size="7835492352" crc="ab31df8b" md5="8461edcad8ca34f240c8021a7e717a3b" sha1="1f217d74610d350a20e85e211d60287aad2414b2"/>
 	</game>
 	<game name="Disney DuckTales - Remastered (USA) (En,Fr,De,Es,It,Pt)" id="53892">
 		<category>Games</category>
@@ -10134,6 +10146,13 @@
 		<description>Hitman: Absolution (Germany) (En,De)</description>
 		<rom name="Hitman - Absolution (Germany) (En,De).iso" size="8738846720" crc="44c28f9b" md5="1177cd828a91906e657d396b98796d2b" sha1="42ea761dfb45db8f252b9496e4082f3c50b94754"/>
 	</game>
+	<game name="Hitman - Absolution (Germany) (En,De) (Rev 1)" id="140413">
+		<category>Games</category>
+		<serial>SQ-2052</serial>
+		<version>Rev 1</version>
+		<description>Hitman: Absolution (Germany) (En,De) (Rev 1)</description>
+		<rom name="Hitman - Absolution (Germany) (En,De) (Rev 1).iso" size="8738846720" crc="ecd780f7" md5="17d8c7d6fd33c848377a5ce10a390381" sha1="24e361f57a734eafbfa7b1d3ddeab1f01a8028aa"/>
+	</game>
 	<game name="Hitman - Absolution (Italy) (En,It)" id="71483">
 		<category>Games</category>
 		<serial>SQ-2052</serial>
@@ -10219,11 +10238,11 @@
 		<description>Homefront (Japan)</description>
 		<rom name="Homefront (Japan).iso" size="7838695424" crc="b09bc851" md5="e95efc1a93fda2f14c4ef30ac7aebd55" sha1="acc5e10bbfc3bd78e5054f9b384d0b99375ddcad"/>
 	</game>
-	<game name="Homefront (USA, Europe)" id="48620">
+	<game name="Homefront (World)" id="48620">
 		<category>Games</category>
 		<serial>TQ-2118</serial>
-		<description>Homefront (USA, Europe)</description>
-		<rom name="Homefront (USA, Europe).iso" size="7838695424" crc="3d48c30d" md5="7eb8df59aa4f53970ef74b443dd842db" sha1="058d6616a9754e200f195e45ce5594cd0180c0c1"/>
+		<description>Homefront (World)</description>
+		<rom name="Homefront (World).iso" size="7838695424" crc="3d48c30d" md5="7eb8df59aa4f53970ef74b443dd842db" sha1="058d6616a9754e200f195e45ce5594cd0180c0c1"/>
 	</game>
 	<game name="Hot Wheels - Beat That! (Europe) (Fr,De,It)" id="49548">
 		<category>Games</category>
