@@ -3,9 +3,9 @@
 <datafile>
 	<header>
 		<name>Microsoft - Xbox</name>
-		<description>Microsoft - Xbox - Datfile (2691) (2026-11-29 23-20-48)</description>
-		<version>2026-11-29 23-20-48</version>
-		<date>2026-11-29 23-20-48</date>
+		<description>Microsoft - Xbox - Datfile (2692) (2026-12-14 07-03-17)</description>
+		<version>2026-12-14 07-03-17</version>
+		<date>2026-12-14 07-03-17</date>
 		<author>redump.info</author>
 		<homepage>redump.info</homepage>
 		<url>https://redump.info/</url>
@@ -6330,28 +6330,28 @@
 		<description>Legends of Wrestling II (USA)</description>
 		<rom name="Legends of Wrestling II (USA).iso" size="7825162240" crc="bf959ddc" md5="2f2bd863545124a713199131feadbc64" sha1="d010dea275397f203cd8b3dfa8ec98fc826960da"/>
 	</game>
-	<game name="LEGO Star Wars - The Video Game (Europe) (En,Fr,De,Es,It,Nl,Da)" id="24495">
+	<game name="Lego Star Wars - The Video Game (Europe) (En,Fr,De,Es,It,Nl,Da)" id="24495">
 		<category>Games</category>
 		<serial>ES-029</serial>
-		<description>LEGO Star Wars: The Video Game (Europe) (En,Fr,De,Es,It,Nl,Da)</description>
-		<rom name="LEGO Star Wars - The Video Game (Europe) (En,Fr,De,Es,It,Nl,Da).iso" size="7825162240" crc="1fe5826f" md5="e5cde2567d19bc37e6c6a892b667057d" sha1="696b33148d3e071b1ff01c959b652d0e018bdc7d"/>
+		<description>Lego Star Wars: The Video Game (Europe) (En,Fr,De,Es,It,Nl,Da)</description>
+		<rom name="Lego Star Wars - The Video Game (Europe) (En,Fr,De,Es,It,Nl,Da).iso" size="7825162240" crc="1fe5826f" md5="e5cde2567d19bc37e6c6a892b667057d" sha1="696b33148d3e071b1ff01c959b652d0e018bdc7d"/>
 	</game>
-	<game name="LEGO Star Wars - The Video Game (USA)" id="25739">
+	<game name="Lego Star Wars - The Video Game (USA)" id="25739">
 		<category>Games</category>
 		<serial>ES-029</serial>
-		<description>LEGO Star Wars: The Video Game (USA)</description>
-		<rom name="LEGO Star Wars - The Video Game (USA).iso" size="7825162240" crc="35c71f37" md5="ec59dede566524935f37cebba392e836" sha1="12ad5df7cb51be327e77ae7f3d9bf3b24fd51b24"/>
+		<description>Lego Star Wars: The Video Game (USA)</description>
+		<rom name="Lego Star Wars - The Video Game (USA).iso" size="7825162240" crc="35c71f37" md5="ec59dede566524935f37cebba392e836" sha1="12ad5df7cb51be327e77ae7f3d9bf3b24fd51b24"/>
 	</game>
-	<game name="LEGO Star Wars II - The Original Trilogy (USA, Europe) (En,Fr,De,Es,It,Da)" id="6527">
+	<game name="Lego Star Wars II - The Original Trilogy (USA, Europe) (En,Fr,De,Es,It,Da)" id="6527">
 		<category>Games</category>
 		<serial>LA-031</serial>
-		<description>LEGO Star Wars II: The Original Trilogy (USA, Europe) (En,Fr,De,Es,It,Da)</description>
-		<rom name="LEGO Star Wars II - The Original Trilogy (USA, Europe) (En,Fr,De,Es,It,Da).iso" size="7825162240" crc="76519cf5" md5="7d42d3cd3f77b782078af3c86d1e4300" sha1="f95a9c76bfa0e9afdfb9c9efbb9369edb9521b25"/>
+		<description>Lego Star Wars II: The Original Trilogy (USA, Europe) (En,Fr,De,Es,It,Da)</description>
+		<rom name="Lego Star Wars II - The Original Trilogy (USA, Europe) (En,Fr,De,Es,It,Da).iso" size="7825162240" crc="76519cf5" md5="7d42d3cd3f77b782078af3c86d1e4300" sha1="f95a9c76bfa0e9afdfb9c9efbb9369edb9521b25"/>
 	</game>
-	<game name="LEGO Super Soccer Adventure (Europe) (Proto)" id="99053">
+	<game name="Lego Super Soccer Adventure (Europe) (Proto)" id="99053">
 		<category>Preproduction</category>
-		<description>LEGO Super Soccer Adventure (Europe) (Proto)</description>
-		<rom name="LEGO Super Soccer Adventure (Europe) (Proto).iso" size="178716672" crc="46ea4f80" md5="56d616c6a2fdd112fbd2e4bcc13f76c2" sha1="9bc41f3327994cd7338aaa8a204e38bca411e482"/>
+		<description>Lego Super Soccer Adventure (Europe) (Proto)</description>
+		<rom name="Lego Super Soccer Adventure (Europe) (Proto).iso" size="178716672" crc="46ea4f80" md5="56d616c6a2fdd112fbd2e4bcc13f76c2" sha1="9bc41f3327994cd7338aaa8a204e38bca411e482"/>
 	</game>
 	<game name="Leisure Suit Larry - Magna Cum Laude (Europe)" id="23872">
 		<category>Games</category>
@@ -7312,6 +7312,12 @@
 		<description>Microsoft Game Studios: New Year 2005 (Japan)</description>
 		<rom name="Microsoft Game Studios - New Year 2005 (Japan).iso" size="7825162240" crc="3bfe3558" md5="f7cc6d5bf2464649e519b0dd3493cebc" sha1="0ac5c5e5694117b66cb39b247dc8c53313e26581"/>
 	</game>
+	<game name="Microsoft Games - Summer 2003 (Japan)" id="140999">
+		<category>Demos</category>
+		<serial>XK-023</serial>
+		<description>Microsoft Games: Summer 2003 (Japan)</description>
+		<rom name="Microsoft Games - Summer 2003 (Japan).iso" size="7825162240" crc="70b75914" md5="3313e1f66699066b908a4f5b1e86b015" sha1="107f85db7cb90a8deb713c0d2e8577e41c090a05"/>
+	</game>
 	<game name="Microsoft Windows Media Center Extender for Xbox (USA)" id="84195">
 		<category>Applications</category>
 		<serial>XX-007</serial>
@@ -7680,7 +7686,7 @@
 		<rom name="MTV Celebrity Deathmatch (USA).iso" size="7825162240" crc="be5976fc" md5="3fd6f4f43e3995b55eb29613e9371d45" sha1="130252260c8f10c00f68d51396bf42e3837280f0"/>
 	</game>
 	<game name="MTV Music Generator 3 (Europe) (En,Fr,De,Es,It)" id="21504">
-		<category>Games</category>
+		<category>Applications</category>
 		<serial>CM-041</serial>
 		<description>MTV Music Generator 3 (Europe) (En,Fr,De,Es,It)</description>
 		<rom name="MTV Music Generator 3 (Europe) (En,Fr,De,Es,It).iso" size="7825162240" crc="d6f7bebc" md5="686b99cf5b78c13e275713712c102e3a" sha1="ca15724fef2fda02a34cff16ae01dc5265b8f76d"/>
