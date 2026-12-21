@@ -3,9 +3,9 @@
 <datafile>
 	<header>
 		<name>Microsoft - Xbox 360</name>
-		<description>Microsoft - Xbox 360 - Datfile (3750) (2026-12-15 01-11-32)</description>
-		<version>2026-12-15 01-11-32</version>
-		<date>2026-12-15 01-11-32</date>
+		<description>Microsoft - Xbox 360 - Datfile (3751) (2026-12-20 11-39-14)</description>
+		<version>2026-12-20 11-39-14</version>
+		<date>2026-12-20 11-39-14</date>
 		<author>redump.info</author>
 		<homepage>redump.info</homepage>
 		<url>https://redump.info/</url>
@@ -294,11 +294,11 @@
 		<description>Adventure Time: Finn &amp; Jake Investigations (USA, Europe) (En,Fr,De,Es,It,Pt)</description>
 		<rom name="Adventure Time - Finn &amp; Jake Investigations (USA, Europe) (En,Fr,De,Es,It,Pt).iso" size="7838695424" crc="863c9549" md5="3657c6cb88eaf6a4dfc8904605913b29" sha1="0af2470503e2455c256d0f2fccb6d4784d03cd39"/>
 	</game>
-	<game name="Adventure Time - The Secret of the Nameless Kingdom (USA, Australia)" id="50273">
+	<game name="Adventure Time - The Secret of the Nameless Kingdom (USA, Australia) (En,Fr,De,Es,It,Pt)" id="50273">
 		<category>Games</category>
 		<serial>74-2006</serial>
-		<description>Adventure Time: The Secret of the Nameless Kingdom (USA, Australia)</description>
-		<rom name="Adventure Time - The Secret of the Nameless Kingdom (USA, Australia).iso" size="7838695424" crc="cf64d040" md5="b9839c05cf42e713ec561d8eea0177ab" sha1="a4989591f1086ab05ebaa8cb144a61c214377ba1"/>
+		<description>Adventure Time: The Secret of the Nameless Kingdom (USA, Australia) (En,Fr,De,Es,It,Pt)</description>
+		<rom name="Adventure Time - The Secret of the Nameless Kingdom (USA, Australia) (En,Fr,De,Es,It,Pt).iso" size="7838695424" crc="cf64d040" md5="b9839c05cf42e713ec561d8eea0177ab" sha1="a4989591f1086ab05ebaa8cb144a61c214377ba1"/>
 	</game>
 	<game name="Adventures of Tintin, The - The Game (USA, Europe) (En,Fr,De,Es,It,Pt)" id="62055">
 		<category>Games</category>
@@ -5681,11 +5681,11 @@
 		<description>Dragon Age: Nachalo (Russia)</description>
 		<rom name="Dragon Age - Nachalo (Russia).iso" size="7838695424" crc="6698377f" md5="e416b7ad4dc851883011d3eddd95671c" sha1="059dfab3a4c9473aac5d3f1580f99e078d286025"/>
 	</game>
-	<game name="Dragon Age - Origins (France)" id="131598">
+	<game name="Dragon Age - Origins (France, Canada)" id="131598">
 		<category>Games</category>
 		<serial>EA-2240</serial>
-		<description>Dragon Age: Origins (France)</description>
-		<rom name="Dragon Age - Origins (France).iso" size="7838695424" crc="9c622fb9" md5="045b3fb10154df07a848f79d51319770" sha1="d56664da70c125f4dd642b1fb624c8d3bbdf5cef"/>
+		<description>Dragon Age: Origins (France, Canada)</description>
+		<rom name="Dragon Age - Origins (France, Canada).iso" size="7838695424" crc="9c622fb9" md5="045b3fb10154df07a848f79d51319770" sha1="d56664da70c125f4dd642b1fb624c8d3bbdf5cef"/>
 	</game>
 	<game name="Dragon Age - Origins (Germany)" id="48619">
 		<category>Games</category>
@@ -11611,6 +11611,12 @@
 		<serial>LS-2023</serial>
 		<description>Let's Dance with Mel B (Europe) (En,Fr,De,Es,It)</description>
 		<rom name="Let's Dance with Mel B (Europe) (En,Fr,De,Es,It).iso" size="7838695424" crc="7a914a23" md5="89b1db9c0c5582176d451519dfe0dc24" sha1="3d300250036d444d5cc628240a03e77ff28ea422"/>
+	</game>
+	<game name="Lightning Returns - Final Fantasy XIII (Asia) (Zh,Ko)" id="141153">
+		<category>Games</category>
+		<serial>SQ-2075</serial>
+		<description>Lightning Returns: Final Fantasy XIII (Asia) (Zh,Ko)</description>
+		<rom name="Lightning Returns - Final Fantasy XIII (Asia) (Zh,Ko).iso" size="8738846720" crc="f6d6cda8" md5="a36c3f00ab19cdac048f936267c81404" sha1="6dd11d186d97f2f58bedea58cb47a99a037b8db7"/>
 	</game>
 	<game name="Lightning Returns - Final Fantasy XIII (Europe)" id="35951">
 		<category>Games</category>
@@ -20732,41 +20738,41 @@
 		<description>Watch Dogs (Japan) (En,Ja,Zh,Ko) (Disc 2)</description>
 		<rom name="Watch Dogs (Japan) (En,Ja,Zh,Ko) (Disc 2).iso" size="8738846720" crc="a0912285" md5="59d90659f4691dea6e47763dd504f500" sha1="5b7104eb2703c4e4425c5cfddcf755f31a022920"/>
 	</game>
-	<game name="Watch_Dogs (Russia) (Pl,Ru,Cs,Hu) (Disc 1)" id="74009">
+	<game name="Watch Dogs (Russia) (Pl,Ru,Cs,Hu) (Disc 1)" id="74009">
 		<category>Games</category>
 		<serial>US-2231</serial>
-		<description>Watch_Dogs (Russia) (Pl,Ru,Cs,Hu) (Disc 1)</description>
-		<rom name="Watch_Dogs (Russia) (Pl,Ru,Cs,Hu) (Disc 1).iso" size="8738846720" crc="c160842c" md5="d7bb1b6bc5dab142bb58d9f0526e1f07" sha1="802c31d0ac977b26fd3313a7d4ea27fbf46653bc"/>
+		<description>Watch Dogs (Russia) (Pl,Ru,Cs,Hu) (Disc 1)</description>
+		<rom name="Watch Dogs (Russia) (Pl,Ru,Cs,Hu) (Disc 1).iso" size="8738846720" crc="c160842c" md5="d7bb1b6bc5dab142bb58d9f0526e1f07" sha1="802c31d0ac977b26fd3313a7d4ea27fbf46653bc"/>
 	</game>
-	<game name="Watch_Dogs (Russia) (Pl,Ru,Cs,Hu) (Disc 2)" id="74010">
+	<game name="Watch Dogs (Russia) (Pl,Ru,Cs,Hu) (Disc 2)" id="74010">
 		<category>Games</category>
 		<serial>US-2231</serial>
-		<description>Watch_Dogs (Russia) (Pl,Ru,Cs,Hu) (Disc 2)</description>
-		<rom name="Watch_Dogs (Russia) (Pl,Ru,Cs,Hu) (Disc 2).iso" size="8738846720" crc="d0c38c5c" md5="a872f3e95596f85f7f0dc101974475ec" sha1="fd2ed8d9a7642183f4305285e0cfab54862473c5"/>
+		<description>Watch Dogs (Russia) (Pl,Ru,Cs,Hu) (Disc 2)</description>
+		<rom name="Watch Dogs (Russia) (Pl,Ru,Cs,Hu) (Disc 2).iso" size="8738846720" crc="d0c38c5c" md5="a872f3e95596f85f7f0dc101974475ec" sha1="fd2ed8d9a7642183f4305285e0cfab54862473c5"/>
 	</game>
-	<game name="Watch_Dogs (USA, Europe) (En,Fr,De,Es,It,Nl,Pt,Sv,No,Da,Fi) (Disc 1) (Installation Disc)" id="61611">
+	<game name="Watch Dogs (USA, Europe) (En,Fr,De,Es,It,Nl,Pt,Sv,No,Da,Fi) (Disc 1) (Installation Disc)" id="61611">
 		<category>Games</category>
 		<serial>US-2231</serial>
-		<description>Watch_Dogs (USA, Europe) (En,Fr,De,Es,It,Nl,Pt,Sv,No,Da,Fi) (Disc 1) (Installation Disc)</description>
-		<rom name="Watch_Dogs (USA, Europe) (En,Fr,De,Es,It,Nl,Pt,Sv,No,Da,Fi) (Disc 1) (Installation Disc).iso" size="8738846720" crc="c7779dba" md5="b29dd3f2202822ee7e1b014619a3f339" sha1="97a465a5d58fda8707f50d5ee2b19c0edb8e9155"/>
+		<description>Watch Dogs (USA, Europe) (En,Fr,De,Es,It,Nl,Pt,Sv,No,Da,Fi) (Disc 1) (Installation Disc)</description>
+		<rom name="Watch Dogs (USA, Europe) (En,Fr,De,Es,It,Nl,Pt,Sv,No,Da,Fi) (Disc 1) (Installation Disc).iso" size="8738846720" crc="c7779dba" md5="b29dd3f2202822ee7e1b014619a3f339" sha1="97a465a5d58fda8707f50d5ee2b19c0edb8e9155"/>
 	</game>
-	<game name="Watch_Dogs (USA, Europe) (En,Fr,De,Es,It,Nl,Pt,Sv,No,Da,Fi) (Disc 2) (Game Disc)" id="61612">
+	<game name="Watch Dogs (USA, Europe) (En,Fr,De,Es,It,Nl,Pt,Sv,No,Da,Fi) (Disc 2) (Game Disc)" id="61612">
 		<category>Games</category>
 		<serial>US-2231</serial>
-		<description>Watch_Dogs (USA, Europe) (En,Fr,De,Es,It,Nl,Pt,Sv,No,Da,Fi) (Disc 2) (Game Disc)</description>
-		<rom name="Watch_Dogs (USA, Europe) (En,Fr,De,Es,It,Nl,Pt,Sv,No,Da,Fi) (Disc 2) (Game Disc).iso" size="8738846720" crc="f38f622c" md5="d23bd7a41351c6a4bdfaf98a9764d700" sha1="204cc8adc848894b515656ba65d6b5bf7c0dec22"/>
+		<description>Watch Dogs (USA, Europe) (En,Fr,De,Es,It,Nl,Pt,Sv,No,Da,Fi) (Disc 2) (Game Disc)</description>
+		<rom name="Watch Dogs (USA, Europe) (En,Fr,De,Es,It,Nl,Pt,Sv,No,Da,Fi) (Disc 2) (Game Disc).iso" size="8738846720" crc="f38f622c" md5="d23bd7a41351c6a4bdfaf98a9764d700" sha1="204cc8adc848894b515656ba65d6b5bf7c0dec22"/>
 	</game>
-	<game name="Watch_Dogs (World) (En,Pt) (Disc 1) (Installation Disc)" id="37092">
+	<game name="Watch Dogs (World) (En,Pt) (Disc 1) (Installation Disc)" id="37092">
 		<category>Games</category>
 		<serial>US-2231</serial>
-		<description>Watch_Dogs (World) (En,Pt) (Disc 1) (Installation Disc)</description>
-		<rom name="Watch_Dogs (World) (En,Pt) (Disc 1) (Installation Disc).iso" size="8738846720" crc="949b17ce" md5="54ff060841d91e61806ead8120f7a174" sha1="7fd88c11c78678fced125fcf0834e306ec1a6612"/>
+		<description>Watch Dogs (World) (En,Pt) (Disc 1) (Installation Disc)</description>
+		<rom name="Watch Dogs (World) (En,Pt) (Disc 1) (Installation Disc).iso" size="8738846720" crc="949b17ce" md5="54ff060841d91e61806ead8120f7a174" sha1="7fd88c11c78678fced125fcf0834e306ec1a6612"/>
 	</game>
-	<game name="Watch_Dogs (World) (En,Pt) (Disc 2) (Game Disc)" id="67106">
+	<game name="Watch Dogs (World) (En,Pt) (Disc 2) (Game Disc)" id="67106">
 		<category>Games</category>
 		<serial>US-2231</serial>
-		<description>Watch_Dogs (World) (En,Pt) (Disc 2) (Game Disc)</description>
-		<rom name="Watch_Dogs (World) (En,Pt) (Disc 2) (Game Disc).iso" size="8738846720" crc="8aafb609" md5="b3aad18db79d20dec23cac76e768fa9b" sha1="2743d66407568b36a575d58e6bad808f6b8fccb6"/>
+		<description>Watch Dogs (World) (En,Pt) (Disc 2) (Game Disc)</description>
+		<rom name="Watch Dogs (World) (En,Pt) (Disc 2) (Game Disc).iso" size="8738846720" crc="8aafb609" md5="b3aad18db79d20dec23cac76e768fa9b" sha1="2743d66407568b36a575d58e6bad808f6b8fccb6"/>
 	</game>
 	<game name="Watchmen - The End Is Nigh - Parts 1 and 2 (USA, Europe) (En,Fr,De,Es,It)" id="13324">
 		<category>Games</category>
