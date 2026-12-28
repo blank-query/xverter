@@ -3,9 +3,9 @@
 <datafile>
 	<header>
 		<name>Microsoft - Xbox 360</name>
-		<description>Microsoft - Xbox 360 - Datfile (3751) (2026-12-20 11-39-14)</description>
-		<version>2026-12-20 11-39-14</version>
-		<date>2026-12-20 11-39-14</date>
+		<description>Microsoft - Xbox 360 - Datfile (3751) (2026-12-28 07-40-24)</description>
+		<version>2026-12-28 07-40-24</version>
+		<date>2026-12-28 07-40-24</date>
 		<author>redump.info</author>
 		<homepage>redump.info</homepage>
 		<url>https://redump.info/</url>
@@ -136,11 +136,11 @@
 		<description>50 Cent: Blood on the Sand (USA, Europe) (En,Fr,De)</description>
 		<rom name="50 Cent - Blood on the Sand (USA, Europe) (En,Fr,De).iso" size="7835492352" crc="ad56f65b" md5="044ed73c5e203274c321eb47b6228d66" sha1="6af5990182fc103a06df3ed820cc4e1b66f75bfa"/>
 	</game>
-	<game name="[eM] - Enchant Arm (Asia)" id="102419">
+	<game name="[eM] - Enchant Arm (Asia, Korea)" id="102419">
 		<category>Games</category>
 		<serial>FS-2003</serial>
-		<description>[eM]: Enchant Arm (Asia)</description>
-		<rom name="[eM] - Enchant Arm (Asia).iso" size="7834892288" crc="d38e6eef" md5="9ac578a8eaec181f9a140ea03b52e258" sha1="9692f39287792ea935931dbeb854976f8cb74eeb"/>
+		<description>[eM]: Enchant Arm (Asia, Korea)</description>
+		<rom name="[eM] - Enchant Arm (Asia, Korea).iso" size="7834892288" crc="d38e6eef" md5="9ac578a8eaec181f9a140ea03b52e258" sha1="9692f39287792ea935931dbeb854976f8cb74eeb"/>
 	</game>
 	<game name="[eM] - Enchant Arm (Japan)" id="75885">
 		<category>Games</category>
@@ -5461,11 +5461,11 @@
 		<description>Disorder 6 (Japan)</description>
 		<rom name="Disorder 6 (Japan).iso" size="7838695424" crc="ba258fbd" md5="fcd8960bd6c6cf27ae0033d1566b093f" sha1="acd4818535c5faaf322dd0dae63b38712d044d20"/>
 	</game>
-	<game name="Divinity II - Ego Draconis (Europe, Asia) (En,Fr,Es,It)" id="20209">
+	<game name="Divinity II - Ego Draconis (Europe, Korea) (En,Fr,Es,It)" id="20209">
 		<category>Games</category>
 		<serial>DT-2003</serial>
-		<description>Divinity II: Ego Draconis (Europe, Asia) (En,Fr,Es,It)</description>
-		<rom name="Divinity II - Ego Draconis (Europe, Asia) (En,Fr,Es,It).iso" size="7838695424" crc="e081933a" md5="e7f8937ec56e80b7fe12e74cd5a3765c" sha1="af635c2ed94c12746668ac8b0ec8db712ae8a197"/>
+		<description>Divinity II: Ego Draconis (Europe, Korea) (En,Fr,Es,It)</description>
+		<rom name="Divinity II - Ego Draconis (Europe, Korea) (En,Fr,Es,It).iso" size="7838695424" crc="e081933a" md5="e7f8937ec56e80b7fe12e74cd5a3765c" sha1="af635c2ed94c12746668ac8b0ec8db712ae8a197"/>
 	</game>
 	<game name="Divinity II - Ego Draconis (Germany) (Fr,De)" id="12560">
 		<category>Games</category>
@@ -6347,11 +6347,11 @@
 		<description>El Shaddai: Ascension of the Metatron (USA, Canada)</description>
 		<rom name="El Shaddai - Ascension of the Metatron (USA, Canada).iso" size="7838695424" crc="4cc05d46" md5="c7ed19a192bb97bccfec19aa71816033" sha1="e75a73f861602d493b3a2f9883037c277dee0f7f"/>
 	</game>
-	<game name="Elder Scrolls IV, The - Oblivion (Asia)" id="68844">
+	<game name="Elder Scrolls IV, The - Oblivion (Asia, Korea)" id="68844">
 		<category>Games</category>
 		<serial>BS-2001</serial>
-		<description>Elder Scrolls IV, The: Oblivion (Asia)</description>
-		<rom name="Elder Scrolls IV, The - Oblivion (Asia).iso" size="7834892288" crc="30223584" md5="5c7779181836917688f9513c424db237" sha1="d6c9a336c84f65bc747b8bd8049363b34d0d7bf1"/>
+		<description>Elder Scrolls IV, The: Oblivion (Asia, Korea)</description>
+		<rom name="Elder Scrolls IV, The - Oblivion (Asia, Korea).iso" size="7834892288" crc="30223584" md5="5c7779181836917688f9513c424db237" sha1="d6c9a336c84f65bc747b8bd8049363b34d0d7bf1"/>
 	</game>
 	<game name="Elder Scrolls IV, The - Oblivion (Europe)" id="57172">
 		<category>Games</category>
@@ -7466,11 +7466,11 @@
 		<description>Fallout: New Vegas: Ultimate Edition (USA, Brazil) (Disc 2)</description>
 		<rom name="Fallout - New Vegas - Ultimate Edition (USA, Brazil) (Disc 2).iso" size="7838695424" crc="a1440ac7" md5="c203903923b93644549226ca97012f35" sha1="76fad92ce1bc23f68f9372c9a2ad6eaf2c1690a7"/>
 	</game>
-	<game name="Fallout 3 (Asia)" id="114595">
+	<game name="Fallout 3 (Asia, Korea)" id="114595">
 		<category>Games</category>
 		<serial>BS-2005</serial>
-		<description>Fallout 3 (Asia)</description>
-		<rom name="Fallout 3 (Asia).iso" size="7835492352" crc="620ae7bf" md5="4a24e26f108a9b695b1cc1780225e9f2" sha1="d06c6461d3e1129bffc6c1e80ec089573bdcdb75"/>
+		<description>Fallout 3 (Asia, Korea)</description>
+		<rom name="Fallout 3 (Asia, Korea).iso" size="7835492352" crc="620ae7bf" md5="4a24e26f108a9b695b1cc1780225e9f2" sha1="d06c6461d3e1129bffc6c1e80ec089573bdcdb75"/>
 	</game>
 	<game name="Fallout 3 (Austria, Switzerland)" id="9804">
 		<category>Games</category>
@@ -7478,11 +7478,11 @@
 		<description>Fallout 3 (Austria, Switzerland)</description>
 		<rom name="Fallout 3 (Austria, Switzerland).iso" size="7835492352" crc="ea803c41" md5="60510e2cf6f114dc0a6eee246b5b7f44" sha1="95aad4bcb8ce27fce24a5d4e5f982882f31d7f1c"/>
 	</game>
-	<game name="Fallout 3 (France)" id="127366">
+	<game name="Fallout 3 (France, Canada)" id="127366">
 		<category>Games</category>
 		<serial>BS-2005</serial>
-		<description>Fallout 3 (France)</description>
-		<rom name="Fallout 3 (France).iso" size="7835492352" crc="da1cd3d4" md5="85e1263a6e5fd1ca3a95ae47113ec690" sha1="676e48ee4bc9df923ec470daadaa34c280727f39"/>
+		<description>Fallout 3 (France, Canada)</description>
+		<rom name="Fallout 3 (France, Canada).iso" size="7835492352" crc="da1cd3d4" md5="85e1263a6e5fd1ca3a95ae47113ec690" sha1="676e48ee4bc9df923ec470daadaa34c280727f39"/>
 	</game>
 	<game name="Fallout 3 (Germany)" id="61719">
 		<category>Games</category>
@@ -7862,11 +7862,11 @@
 		<description>FIFA 07 (Scandinavia) (En,Sv,No,Da)</description>
 		<rom name="FIFA 07 (Scandinavia) (En,Sv,No,Da).iso" size="7834892288" crc="cd2f7888" md5="62df4dc9292b2d297610db503a82e58f" sha1="0b80bc92a1458c23639f7b2bb33a990ff77e9f05"/>
 	</game>
-	<game name="FIFA 08 (Asia) (En,Ko)" id="115287">
+	<game name="FIFA 08 (Asia, Korea) (En,Ko)" id="115287">
 		<category>Games</category>
 		<serial>EA-2079</serial>
-		<description>FIFA 08 (Asia) (En,Ko)</description>
-		<rom name="FIFA 08 (Asia) (En,Ko).iso" size="7835492352" crc="1d9125b5" md5="1768e383066ec7257eda6fa59cbe6a7d" sha1="1c74cf567b540ea8ffaa667284debb72f31942e4"/>
+		<description>FIFA 08 (Asia, Korea) (En,Ko)</description>
+		<rom name="FIFA 08 (Asia, Korea) (En,Ko).iso" size="7835492352" crc="1d9125b5" md5="1768e383066ec7257eda6fa59cbe6a7d" sha1="1c74cf567b540ea8ffaa667284debb72f31942e4"/>
 	</game>
 	<game name="FIFA 08 (Europe)" id="60746">
 		<category>Games</category>
@@ -8414,11 +8414,11 @@
 		<description>Fight Night Champion (USA, Europe) (En,Fr,De)</description>
 		<rom name="Fight Night Champion (USA, Europe) (En,Fr,De).iso" size="7838695424" crc="6374ad48" md5="43c2889fbcf9a74a48375b7e58b1c3b3" sha1="4213b2f213c92f2a8f83eee44c9161a9653dcc48"/>
 	</game>
-	<game name="Fight Night Round 3 (Asia)" id="65270">
+	<game name="Fight Night Round 3 (Asia, Korea)" id="65270">
 		<category>Games</category>
 		<serial>EA-2014</serial>
-		<description>Fight Night Round 3 (Asia)</description>
-		<rom name="Fight Night Round 3 (Asia).iso" size="7834892288" crc="a667e9f7" md5="e10c7235fdbc2d5041e9a6ec1e558dd0" sha1="23d1476d92fc8dc7c88accd266339a3c143a2cdc"/>
+		<description>Fight Night Round 3 (Asia, Korea)</description>
+		<rom name="Fight Night Round 3 (Asia, Korea).iso" size="7834892288" crc="a667e9f7" md5="e10c7235fdbc2d5041e9a6ec1e558dd0" sha1="23d1476d92fc8dc7c88accd266339a3c143a2cdc"/>
 	</game>
 	<game name="Fight Night Round 3 (Europe) (En,Fr)" id="7713">
 		<category>Games</category>
@@ -8733,17 +8733,17 @@
 		<description>Forza Motorsport 2 (Japan, Asia) (En,Ja,Fr,De,Es,It,Zh,Ko,Pl,Cs,Hu)</description>
 		<rom name="Forza Motorsport 2 (Japan, Asia) (En,Ja,Fr,De,Es,It,Zh,Ko,Pl,Cs,Hu).iso" size="7835492352" crc="797c2ec1" md5="6e99f9175ddd16c91ced436c48a5dbd6" sha1="f210d0423ad3aaac0df889ff83e7a9f317bd399a"/>
 	</game>
-	<game name="Forza Motorsport 2 (USA) (En,Ja,Fr,De,Es,It,Zh,Ko,Pl,Cs,Hu)" id="12488">
-		<category>Games</category>
-		<serial>MS-2026</serial>
-		<description>Forza Motorsport 2 (USA) (En,Ja,Fr,De,Es,It,Zh,Ko,Pl,Cs,Hu)</description>
-		<rom name="Forza Motorsport 2 (USA) (En,Ja,Fr,De,Es,It,Zh,Ko,Pl,Cs,Hu).iso" size="7835492352" crc="becbe6dd" md5="b3e6dff1d18e7d4e2409afed64b50cb1" sha1="711344da825a3985ff430c8edd08df44b5112b47"/>
-	</game>
 	<game name="Forza Motorsport 2 (USA) (En,Ja,Fr,De,Es,It,Zh,Ko,Pl,Cs,Hu) (Bonus Disc)" id="72053">
 		<category>Bonus Discs</category>
 		<serial>MS-2163</serial>
 		<description>Forza Motorsport 2 (USA) (En,Ja,Fr,De,Es,It,Zh,Ko,Pl,Cs,Hu) (Bonus Disc)</description>
 		<rom name="Forza Motorsport 2 (USA) (En,Ja,Fr,De,Es,It,Zh,Ko,Pl,Cs,Hu) (Bonus Disc).iso" size="7835492352" crc="d3e854a0" md5="58e5c632ce0265c1626a6558858d5194" sha1="461093187fb9644a1dd24582fa5b975a605119c9"/>
+	</game>
+	<game name="Forza Motorsport 2 (USA, Canada) (En,Ja,Fr,De,Es,It,Zh,Ko,Pl,Cs,Hu)" id="12488">
+		<category>Games</category>
+		<serial>MS-2026</serial>
+		<description>Forza Motorsport 2 (USA, Canada) (En,Ja,Fr,De,Es,It,Zh,Ko,Pl,Cs,Hu)</description>
+		<rom name="Forza Motorsport 2 (USA, Canada) (En,Ja,Fr,De,Es,It,Zh,Ko,Pl,Cs,Hu).iso" size="7835492352" crc="becbe6dd" md5="b3e6dff1d18e7d4e2409afed64b50cb1" sha1="711344da825a3985ff430c8edd08df44b5112b47"/>
 	</game>
 	<game name="Forza Motorsport 3 (Europe, Australia) (En,Ja,Fr,De,Es,It,Zh,Ko,Pl,Ru,Cs,Hu) (Disc 1) (Play Disc)" id="11494">
 		<category>Games</category>
@@ -9294,11 +9294,11 @@
 		<description>Grand Theft Auto IV (Australia) (En,Fr,De,Es,It)</description>
 		<rom name="Grand Theft Auto IV (Australia) (En,Fr,De,Es,It).iso" size="7835492352" crc="7e0fc6bf" md5="a562d0a1d2a02f3447074c80d038a71b" sha1="46a92bd70bfb1c1ce5cc00374a4d34f9c4a566bd"/>
 	</game>
-	<game name="Grand Theft Auto IV (Europe, Asia) (En,Fr,De,Es,It)" id="7716">
+	<game name="Grand Theft Auto IV (Europe, Korea) (En,Fr,De,Es,It)" id="7716">
 		<category>Games</category>
 		<serial>TT-2034</serial>
-		<description>Grand Theft Auto IV (Europe, Asia) (En,Fr,De,Es,It)</description>
-		<rom name="Grand Theft Auto IV (Europe, Asia) (En,Fr,De,Es,It).iso" size="7835492352" crc="1ef875e2" md5="f4944dbbfd8d09f0aff842722eef2c61" sha1="97f14ee1a7db8ef4c97696e08c1656dbcf2d689e"/>
+		<description>Grand Theft Auto IV (Europe, Korea) (En,Fr,De,Es,It)</description>
+		<rom name="Grand Theft Auto IV (Europe, Korea) (En,Fr,De,Es,It).iso" size="7835492352" crc="1ef875e2" md5="f4944dbbfd8d09f0aff842722eef2c61" sha1="97f14ee1a7db8ef4c97696e08c1656dbcf2d689e"/>
 	</game>
 	<game name="Grand Theft Auto IV (Japan)" id="53509">
 		<category>Games</category>
@@ -10385,7 +10385,6 @@
 	</game>
 	<game name="Important Update (USA)" id="62793">
 		<category>Applications</category>
-		<serial>XB-2006</serial>
 		<description>Important Update (USA)</description>
 		<rom name="Important Update (USA).cue" size="88" crc="719bb6d8" md5="c4b8f9382cb225a57bb73d9f6b1553f3" sha1="9cb29983526c83e7d6c08e6dc5c482c4769fcdf0"/>
 		<rom name="Important Update (USA).bin" size="121711296" crc="9dd8a14b" md5="9748b92954ced29aca89d9107bd5446e" sha1="467593040b6472b6e8cd8bdaaad01deff8d490df"/>
@@ -10968,12 +10967,12 @@
 		<description>Kinect Adventures! (Europe, Asia) (En,Ja,Fr,De,Es,It,Nl,Pt,Zh,Ko,Pl,Ru)</description>
 		<rom name="Kinect Adventures! (Europe, Asia) (En,Ja,Fr,De,Es,It,Nl,Pt,Zh,Ko,Pl,Ru).iso" size="7838695424" crc="08c426ec" md5="45d0989dc3af895d68b5caeac3ceb910" sha1="88fe7d00f5ac07f625271b36e51c7c0afd58ecc0"/>
 	</game>
-	<game name="Kinect Adventures! (Europe, Asia) (En,Ja,Fr,De,Es,It,Nl,Pt,Zh,Ko,Pl,Ru) (Rev 1)" id="82127">
+	<game name="Kinect Adventures! (Europe, Korea) (En,Ja,Fr,De,Es,It,Nl,Pt,Zh,Ko,Pl,Ru) (Rev 1)" id="82127">
 		<category>Games</category>
 		<serial>MS-2285</serial>
 		<version>Rev 1</version>
-		<description>Kinect Adventures! (Europe, Asia) (En,Ja,Fr,De,Es,It,Nl,Pt,Zh,Ko,Pl,Ru) (Rev 1)</description>
-		<rom name="Kinect Adventures! (Europe, Asia) (En,Ja,Fr,De,Es,It,Nl,Pt,Zh,Ko,Pl,Ru) (Rev 1).iso" size="7838695424" crc="d3b951e9" md5="bfdc6caff4e86b0888466099e90af8b6" sha1="91d8a29d85d827f71d1f16d007acca6f9ee6ff52"/>
+		<description>Kinect Adventures! (Europe, Korea) (En,Ja,Fr,De,Es,It,Nl,Pt,Zh,Ko,Pl,Ru) (Rev 1)</description>
+		<rom name="Kinect Adventures! (Europe, Korea) (En,Ja,Fr,De,Es,It,Nl,Pt,Zh,Ko,Pl,Ru) (Rev 1).iso" size="7838695424" crc="d3b951e9" md5="bfdc6caff4e86b0888466099e90af8b6" sha1="91d8a29d85d827f71d1f16d007acca6f9ee6ff52"/>
 	</game>
 	<game name="Kinect Adventures! (USA) (En,Ja,Fr,De,Es,It,Nl,Pt,Zh,Ko,Pl,Ru) (Rev 2)" id="131761">
 		<category>Games</category>
@@ -14026,11 +14025,11 @@
 		<description>NBA Live 09 (USA)</description>
 		<rom name="NBA Live 09 (USA).iso" size="7835492352" crc="bb3e3dc5" md5="bd18a0ac0b703589616d44443a7c7ede" sha1="b96abb133082ef0fbda9d6c0f08ff0298ef7e87e"/>
 	</game>
-	<game name="NBA Live 10 (Europe, Asia)" id="69934">
+	<game name="NBA Live 10 (Europe, Korea)" id="69934">
 		<category>Games</category>
 		<serial>EA-2241</serial>
-		<description>NBA Live 10 (Europe, Asia)</description>
-		<rom name="NBA Live 10 (Europe, Asia).iso" size="7838695424" crc="dc360fb3" md5="0c9f94e535847ce6230efd45c4607ec3" sha1="64d72e82c97413f6c27711273a5607e3812e81b4"/>
+		<description>NBA Live 10 (Europe, Korea)</description>
+		<rom name="NBA Live 10 (Europe, Korea).iso" size="7838695424" crc="dc360fb3" md5="0c9f94e535847ce6230efd45c4607ec3" sha1="64d72e82c97413f6c27711273a5607e3812e81b4"/>
 	</game>
 	<game name="NBA Live 10 (Japan)" id="91272">
 		<category>Games</category>
@@ -14284,11 +14283,11 @@
 		<description>Need for Speed: Most Wanted: A Criterion Game (USA, Europe) (En,Fr,De,Es,It,Nl,Ar)</description>
 		<rom name="Need for Speed - Most Wanted - A Criterion Game (USA, Europe) (En,Fr,De,Es,It,Nl,Ar).iso" size="8738846720" crc="467c3ecd" md5="e8b92657a840c4acc572780ca6c29f45" sha1="aadc8366734a3dfadd5aa9593813287b72bed30c"/>
 	</game>
-	<game name="Need for Speed - ProStreet (Asia) (En,Es)" id="132717">
+	<game name="Need for Speed - ProStreet (Asia, Korea) (En,Es)" id="132717">
 		<category>Games</category>
 		<serial>EA-2082</serial>
-		<description>Need for Speed: ProStreet (Asia) (En,Es)</description>
-		<rom name="Need for Speed - ProStreet (Asia) (En,Es).iso" size="7835492352" crc="7edbe40b" md5="8f7b613fdee132729741912be4ed053e" sha1="93ca5a7f3e01eb881128383538db949895236beb"/>
+		<description>Need for Speed: ProStreet (Asia, Korea) (En,Es)</description>
+		<rom name="Need for Speed - ProStreet (Asia, Korea) (En,Es).iso" size="7835492352" crc="7edbe40b" md5="8f7b613fdee132729741912be4ed053e" sha1="93ca5a7f3e01eb881128383538db949895236beb"/>
 	</game>
 	<game name="Need for Speed - ProStreet (Europe) (Es,It)" id="71478">
 		<category>Games</category>
@@ -14334,7 +14333,7 @@
 	</game>
 	<game name="Need for Speed - Rivals (USA, Europe) (En,Ja,Fr,De,Es,It,Nl,Pt,Zh,Pl,Ru)" id="60795">
 		<category>Games</category>
-		<serial>EA-2502, 100275403301</serial>
+		<serial>EA-2502</serial>
 		<description>Need for Speed: Rivals (USA, Europe) (En,Ja,Fr,De,Es,It,Nl,Pt,Zh,Pl,Ru)</description>
 		<rom name="Need for Speed - Rivals (USA, Europe) (En,Ja,Fr,De,Es,It,Nl,Pt,Zh,Pl,Ru).iso" size="8738846720" crc="15208524" md5="199539a3c6bfc1cf342c32c07129333e" sha1="e9a42f78926466ca36de1fa92dfd449c579de4a0"/>
 	</game>
@@ -15401,14 +15400,12 @@
 	</game>
 	<game name="Original Xbox Game Support - August 2006 (1.5) (USA)" id="108718">
 		<category>Applications</category>
-		<serial>XF-2001</serial>
 		<description>Original Xbox Game Support: August 2006 (1.5) (USA)</description>
 		<rom name="Original Xbox Game Support - August 2006 (1.5) (USA).cue" size="118" crc="4f3bd0c2" md5="465b5fabc4aedede9f9e1a7ea5cb849a" sha1="0a86d9fcb7cef87270ddc4eaa99fb39f7fa81e61"/>
 		<rom name="Original Xbox Game Support - August 2006 (1.5) (USA).bin" size="7992096" crc="19e91407" md5="3f3c006c84368890a4f33021345f6858" sha1="2769f0abac25fe37088e08359d3d45f423897733"/>
 	</game>
 	<game name="Original Xbox Game Support - December 2005 (1.2) (USA, Canada)" id="115203">
 		<category>Applications</category>
-		<serial>XF-2001</serial>
 		<description>Original Xbox Game Support: December 2005 (1.2) (USA, Canada)</description>
 		<rom name="Original Xbox Game Support - December 2005 (1.2) (USA, Canada).cue" size="128" crc="10e23626" md5="298c3481fc2d3e84f176e637b8c3ffa7" sha1="58f8f06d447b8c91d23cc6ce4531879b92ef542d"/>
 		<rom name="Original Xbox Game Support - December 2005 (1.2) (USA, Canada).bin" size="4642848" crc="5117405b" md5="ab98e75457028d11c5b9d746dd792808" sha1="fafec9ca3dd075034e5e4d8e1d3b0360684fe01e"/>
@@ -16458,23 +16455,23 @@
 		<description>Radirgy Noa Massive (Japan) (En,Ja)</description>
 		<rom name="Radirgy Noa Massive (Japan) (En,Ja).iso" size="7838695424" crc="79107315" md5="219b3e71c8d984c2bc6b63d90d2a84cf" sha1="1db1f9884cbcf9fc6ccc45c2fae5157f21f8cedd"/>
 	</game>
-	<game name="Rage (Asia) (En,Fr,Es) (Disc 1)" id="37431">
+	<game name="Rage (Asia, Korea) (En,Fr,Es) (Disc 1)" id="37431">
 		<category>Games</category>
 		<serial>BS-2028</serial>
-		<description>Rage (Asia) (En,Fr,Es) (Disc 1)</description>
-		<rom name="Rage (Asia) (En,Fr,Es) (Disc 1).iso" size="8738846720" crc="3f6c9832" md5="30179e1d08c7a3b8c52ee01e5c163309" sha1="80a4abdeae0baff8e76fc49c339f32707f7ca82c"/>
+		<description>Rage (Asia, Korea) (En,Fr,Es) (Disc 1)</description>
+		<rom name="Rage (Asia, Korea) (En,Fr,Es) (Disc 1).iso" size="8738846720" crc="3f6c9832" md5="30179e1d08c7a3b8c52ee01e5c163309" sha1="80a4abdeae0baff8e76fc49c339f32707f7ca82c"/>
 	</game>
-	<game name="Rage (Asia) (En,Fr,Es) (Disc 2)" id="37432">
+	<game name="Rage (Asia, Korea) (En,Fr,Es) (Disc 2)" id="37432">
 		<category>Games</category>
 		<serial>BS-2028</serial>
-		<description>Rage (Asia) (En,Fr,Es) (Disc 2)</description>
-		<rom name="Rage (Asia) (En,Fr,Es) (Disc 2).iso" size="8738846720" crc="381e36b4" md5="38f2ac0663d1903739d306184f3b48cb" sha1="e788d22042da9d5d6dfe9be9eca5a6f6772d680f"/>
+		<description>Rage (Asia, Korea) (En,Fr,Es) (Disc 2)</description>
+		<rom name="Rage (Asia, Korea) (En,Fr,Es) (Disc 2).iso" size="8738846720" crc="381e36b4" md5="38f2ac0663d1903739d306184f3b48cb" sha1="e788d22042da9d5d6dfe9be9eca5a6f6772d680f"/>
 	</game>
-	<game name="Rage (Asia) (En,Fr,Es) (Disc 3)" id="37433">
+	<game name="Rage (Asia, Korea) (En,Fr,Es) (Disc 3)" id="37433">
 		<category>Games</category>
 		<serial>BS-2028</serial>
-		<description>Rage (Asia) (En,Fr,Es) (Disc 3)</description>
-		<rom name="Rage (Asia) (En,Fr,Es) (Disc 3).iso" size="8738846720" crc="0e8b9590" md5="0b567d00846bb93c2407f92b049f9370" sha1="57b929651eea36356850b286dbe0a2b761a2c854"/>
+		<description>Rage (Asia, Korea) (En,Fr,Es) (Disc 3)</description>
+		<rom name="Rage (Asia, Korea) (En,Fr,Es) (Disc 3).iso" size="8738846720" crc="0e8b9590" md5="0b567d00846bb93c2407f92b049f9370" sha1="57b929651eea36356850b286dbe0a2b761a2c854"/>
 	</game>
 	<game name="Rage (Europe) (Disc 1)" id="71437">
 		<category>Games</category>
@@ -16694,7 +16691,7 @@
 	</game>
 	<game name="Red Dead Redemption (World) (En,Fr,De,Es,It)" id="13298">
 		<category>Games</category>
-		<serial>TT-2091, 5248082/DVD</serial>
+		<serial>TT-2091</serial>
 		<description>Red Dead Redemption (World) (En,Fr,De,Es,It)</description>
 		<rom name="Red Dead Redemption (World) (En,Fr,De,Es,It).iso" size="7838695424" crc="11ca8be9" md5="2dbabdb7be8bd034829c90a7380d6aa6" sha1="7051eaf8d64701406dc896ddc35719d6c96fec94"/>
 	</game>
@@ -17807,11 +17804,11 @@
 		<description>Shadowrun (Japan)</description>
 		<rom name="Shadowrun (Japan).iso" size="7835492352" crc="54db6937" md5="4d749ddda8acf44d3702bfd18a5d7e69" sha1="9df33271b9940d8c512937bc3395af8bcadee363"/>
 	</game>
-	<game name="Shadowrun (USA) (En,Fr,Es)" id="16213">
+	<game name="Shadowrun (USA, Canada) (En,Fr,Es)" id="16213">
 		<category>Games</category>
 		<serial>MS-2006</serial>
-		<description>Shadowrun (USA) (En,Fr,Es)</description>
-		<rom name="Shadowrun (USA) (En,Fr,Es).iso" size="7835492352" crc="f0028866" md5="38a12c8618a39554b26ec283bbf05342" sha1="03c863feccc17a31cdd37a7afec44cbd675239de"/>
+		<description>Shadowrun (USA, Canada) (En,Fr,Es)</description>
+		<rom name="Shadowrun (USA, Canada) (En,Fr,Es).iso" size="7835492352" crc="f0028866" md5="38a12c8618a39554b26ec283bbf05342" sha1="03c863feccc17a31cdd37a7afec44cbd675239de"/>
 	</game>
 	<game name="Shadows of the Damned (Japan) (En,Ja)" id="92210">
 		<category>Games</category>
@@ -17932,11 +17929,11 @@
 		<description>Shin Sangoku Musou 4: Empires (Japan, Asia)</description>
 		<rom name="Shin Sangoku Musou 4 - Empires (Japan, Asia).iso" size="7834892288" crc="98cd93d6" md5="b9ece49278751fb59932fd50a6ab2bf6" sha1="aa5426b73a95936e82b86f68d0f8604d7930b2f2"/>
 	</game>
-	<game name="Shin Sangoku Musou 4 Special (Asia)" id="101182">
+	<game name="Shin Sangoku Musou 4 Special (Asia, Korea)" id="101182">
 		<category>Games</category>
 		<serial>KO-2001</serial>
-		<description>Shin Sangoku Musou 4 Special (Asia)</description>
-		<rom name="Shin Sangoku Musou 4 Special (Asia).iso" size="7834892288" crc="08dfe127" md5="c0754e868a142318a0afb96ac4b957e7" sha1="a355b206a5d1519f946249474c7461e698b82eb6"/>
+		<description>Shin Sangoku Musou 4 Special (Asia, Korea)</description>
+		<rom name="Shin Sangoku Musou 4 Special (Asia, Korea).iso" size="7834892288" crc="08dfe127" md5="c0754e868a142318a0afb96ac4b957e7" sha1="a355b206a5d1519f946249474c7461e698b82eb6"/>
 	</game>
 	<game name="Shin Sangoku Musou 4 Special (Japan)" id="59184">
 		<category>Games</category>
@@ -17958,14 +17955,12 @@
 	</game>
 	<game name="Shodai Xbox Game Gokansei Update Disc - 2007-nen 11-gatsuban (Japan)" id="139881">
 		<category>Applications</category>
-		<serial>XF-2001</serial>
 		<description>Shodai Xbox Game Gokansei Update Disc: 2007-nen 11-gatsuban (Japan)</description>
 		<rom name="Shodai Xbox Game Gokansei Update Disc - 2007-nen 11-gatsuban (Japan).cue" size="134" crc="2c86e0a7" md5="e45364e6412d40c056c0ba8781fb0153" sha1="1466bd2816eeffa12393a410ec77d862a65ea910"/>
 		<rom name="Shodai Xbox Game Gokansei Update Disc - 2007-nen 11-gatsuban (Japan).bin" size="15652560" crc="42ad76c6" md5="d3eb5dc16e6ab11a79766a0e742640ac" sha1="13dc25f7f96f0238a195b36612679d0bc31bcc81"/>
 	</game>
 	<game name="Shodai Xbox Game Gokansei Update Disc - 2007-nen 7-gatsuban (Japan) (En,Ja,Fr,De,Es,It,Pt,Zh,Ko,Pl,Ru)" id="34143">
 		<category>Applications</category>
-		<serial>XF-2001</serial>
 		<description>Shodai Xbox Game Gokansei Update Disc: 2007-nen 7-gatsuban (Japan) (En,Ja,Fr,De,Es,It,Pt,Zh,Ko,Pl,Ru)</description>
 		<rom name="Shodai Xbox Game Gokansei Update Disc - 2007-nen 7-gatsuban (Japan) (En,Ja,Fr,De,Es,It,Pt,Zh,Ko,Pl,Ru).cue" size="168" crc="da3573b1" md5="10c99a5a1a0b0ec77b33066323dbe3ff" sha1="d5906c490d4b18013aaebe6d92be9d07bc0714b3"/>
 		<rom name="Shodai Xbox Game Gokansei Update Disc - 2007-nen 7-gatsuban (Japan) (En,Ja,Fr,De,Es,It,Pt,Zh,Ko,Pl,Ru).bin" size="15285648" crc="5d80f39d" md5="92499cd65c32115e945dc6386da7decb" sha1="a82de31f0bb36fc3bc9437fbc6bd5488a3fad6f1"/>
@@ -20686,7 +20681,7 @@
 	</game>
 	<game name="Warriors - Legends of Troy (Europe) (En,Fr,De,Es,It)" id="72081">
 		<category>Games</category>
-		<serial>KO-2032, KO203203E0X11</serial>
+		<serial>KO-2032</serial>
 		<description>Warriors: Legends of Troy (Europe) (En,Fr,De,Es,It)</description>
 		<rom name="Warriors - Legends of Troy (Europe) (En,Fr,De,Es,It).iso" size="7838695424" crc="3937f4fd" md5="2db546bc3361ac02aa8bb2ec6514cd24" sha1="47e8fb9ae06a8370d6d715ed58a98fc751e56994"/>
 	</game>
@@ -21028,25 +21023,25 @@
 	</game>
 	<game name="Wolfenstein - The New Order (World) (En,Fr,Es,It,Pl,Ru) (Disc 1)" id="39013">
 		<category>Games</category>
-		<serial>BS-2037, BS-203701W--X14</serial>
+		<serial>BS-2037</serial>
 		<description>Wolfenstein: The New Order (World) (En,Fr,Es,It,Pl,Ru) (Disc 1)</description>
 		<rom name="Wolfenstein - The New Order (World) (En,Fr,Es,It,Pl,Ru) (Disc 1).iso" size="8738846720" crc="1b621be5" md5="a975e6724fda43731645d8e207aa0a8b" sha1="13ad647ab4b6f8f0cb6f1a70f0b8811148e502a2"/>
 	</game>
 	<game name="Wolfenstein - The New Order (World) (En,Fr,Es,It,Pl,Ru) (Disc 2)" id="39014">
 		<category>Games</category>
-		<serial>BS-2037, BS-203701W--X24</serial>
+		<serial>BS-2037</serial>
 		<description>Wolfenstein: The New Order (World) (En,Fr,Es,It,Pl,Ru) (Disc 2)</description>
 		<rom name="Wolfenstein - The New Order (World) (En,Fr,Es,It,Pl,Ru) (Disc 2).iso" size="8738846720" crc="64f8882d" md5="c526743a1a35800d1fcfdef5681b4b19" sha1="fded816abac0af7a328ac6fa78370691ccd037e7"/>
 	</game>
 	<game name="Wolfenstein - The New Order (World) (En,Fr,Es,It,Pl,Ru) (Disc 3)" id="39015">
 		<category>Games</category>
-		<serial>BS-2037, BS-203701W--X34</serial>
+		<serial>BS-2037</serial>
 		<description>Wolfenstein: The New Order (World) (En,Fr,Es,It,Pl,Ru) (Disc 3)</description>
 		<rom name="Wolfenstein - The New Order (World) (En,Fr,Es,It,Pl,Ru) (Disc 3).iso" size="8738846720" crc="4d81838c" md5="2483e4f6896631a4921e7026e93836cf" sha1="22aded568e51835ae3dd7c48cdca59e1a4da39e5"/>
 	</game>
 	<game name="Wolfenstein - The New Order (World) (En,Fr,Es,It,Pl,Ru) (Disc 4)" id="39016">
 		<category>Games</category>
-		<serial>BS-2037, BS-203701W--X44</serial>
+		<serial>BS-2037</serial>
 		<description>Wolfenstein: The New Order (World) (En,Fr,Es,It,Pl,Ru) (Disc 4)</description>
 		<rom name="Wolfenstein - The New Order (World) (En,Fr,Es,It,Pl,Ru) (Disc 4).iso" size="8738846720" crc="7368f0c9" md5="b4ad67a8675ba177743b2e9fee9ba8ea" sha1="11c1e675164872f85cbe8bb626472a2989d8d00f"/>
 	</game>

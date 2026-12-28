@@ -3,9 +3,9 @@
 <datafile>
 	<header>
 		<name>Microsoft - Xbox</name>
-		<description>Microsoft - Xbox - Datfile (2692) (2026-12-20 03-09-14)</description>
-		<version>2026-12-20 03-09-14</version>
-		<date>2026-12-20 03-09-14</date>
+		<description>Microsoft - Xbox - Datfile (2693) (2026-12-28 07-50-22)</description>
+		<version>2026-12-28 07-50-22</version>
+		<date>2026-12-28 07-50-22</date>
 		<author>redump.info</author>
 		<homepage>redump.info</homepage>
 		<url>https://redump.info/</url>
@@ -454,11 +454,11 @@
 		<description>Aoi Namida (Japan)</description>
 		<rom name="Aoi Namida (Japan).iso" size="7825162240" crc="15fd036e" md5="7b0065eb19c3d5d1bc753343b3f6049d" sha1="b845e45ee19d8457c05d5af0aed2c2d9fa406ff3"/>
 	</game>
-	<game name="Apex (Asia) (En,Fr,Es)" id="68706">
+	<game name="Apex (Asia, Korea) (En,Fr,Es)" id="68706">
 		<category>Games</category>
 		<serial>IG-021</serial>
-		<description>Apex (Asia) (En,Fr,Es)</description>
-		<rom name="Apex (Asia) (En,Fr,Es).iso" size="7825162240" crc="50073f2d" md5="d37b2abbe1a3c20c0d4736e8e03aef56" sha1="025751c1e4f6fe926e41ca3b73cf1482422d839c"/>
+		<description>Apex (Asia, Korea) (En,Fr,Es)</description>
+		<rom name="Apex (Asia, Korea) (En,Fr,Es).iso" size="7825162240" crc="50073f2d" md5="d37b2abbe1a3c20c0d4736e8e03aef56" sha1="025751c1e4f6fe926e41ca3b73cf1482422d839c"/>
 	</game>
 	<game name="Apex (USA) (En,Fr,Es)" id="13494">
 		<category>Games</category>
@@ -1015,11 +1015,11 @@
 		<description>Blazing Angels: Squadrons of WWII (USA, Europe) (En,Fr,De,Es,It)</description>
 		<rom name="Blazing Angels - Squadrons of WWII (USA, Europe) (En,Fr,De,Es,It).iso" size="7825162240" crc="eb028129" md5="4a3efb8cad853104a9c4ea8c6ae0d6d5" sha1="4781b4b963b4b8fd64675d424b13b7e9a9868efa"/>
 	</game>
-	<game name="Blinx - The Time Sweeper (Asia) (En,Ja)" id="59396">
+	<game name="Blinx - The Time Sweeper (Asia, Korea) (En,Ja)" id="59396">
 		<category>Games</category>
 		<serial>MS-019</serial>
-		<description>Blinx: The Time Sweeper (Asia) (En,Ja)</description>
-		<rom name="Blinx - The Time Sweeper (Asia) (En,Ja).iso" size="7825162240" crc="3ecd7d99" md5="a51e5af8821456cec1935a638a92d749" sha1="cceeb37724f8eeda6809b04fd7ac438cd468cd7b"/>
+		<description>Blinx: The Time Sweeper (Asia, Korea) (En,Ja)</description>
+		<rom name="Blinx - The Time Sweeper (Asia, Korea) (En,Ja).iso" size="7825162240" crc="3ecd7d99" md5="a51e5af8821456cec1935a638a92d749" sha1="cceeb37724f8eeda6809b04fd7ac438cd468cd7b"/>
 	</game>
 	<game name="Blinx - The Time Sweeper (Europe) (En,Ja,Fr,De,Es,It)" id="21592">
 		<category>Games</category>
@@ -1045,12 +1045,12 @@
 		<description>Blinx: The Time Sweeper (USA) (En,Ja)</description>
 		<rom name="Blinx - The Time Sweeper (USA) (En,Ja).iso" size="7825162240" crc="b5696c3f" md5="ee093afc0386b6bcaa84a8b24e4bfc46" sha1="2572cfd7b28e0f665d560e4e76ab536deb7655c6"/>
 	</game>
-	<game name="Blinx - The Time Sweeper (USA) (En,Ja) (Rev 1)" id="94255">
+	<game name="Blinx - The Time Sweeper (USA, Mexico) (En,Ja) (Rev 1)" id="94255">
 		<category>Games</category>
 		<serial>MS-019</serial>
 		<version>Rev 1</version>
-		<description>Blinx: The Time Sweeper (USA) (En,Ja) (Rev 1)</description>
-		<rom name="Blinx - The Time Sweeper (USA) (En,Ja) (Rev 1).iso" size="7825162240" crc="bb4bd681" md5="76fdf4df4d9d09c55d2efc63933455f1" sha1="c24cd17b4666e0024a43b41654dfa7549719d752"/>
+		<description>Blinx: The Time Sweeper (USA, Mexico) (En,Ja) (Rev 1)</description>
+		<rom name="Blinx - The Time Sweeper (USA, Mexico) (En,Ja) (Rev 1).iso" size="7825162240" crc="bb4bd681" md5="76fdf4df4d9d09c55d2efc63933455f1" sha1="c24cd17b4666e0024a43b41654dfa7549719d752"/>
 	</game>
 	<game name="Blinx 2 - Masters of Time &amp; Space (World) (En,Ja,Fr,De,Es,It)" id="9001">
 		<category>Games</category>
@@ -2781,11 +2781,11 @@
 		<description>Dead or Alive 3 (USA) (En,Ja)</description>
 		<rom name="Dead or Alive 3 (USA) (En,Ja).iso" size="7825162240" crc="3ca64a6d" md5="75093153a6eab31568f3bb2981534027" sha1="0353198769d0a6ea0050daaa74dd502429d2e6fa"/>
 	</game>
-	<game name="Dead or Alive Xtreme Beach Volleyball (Asia) (En,Ja)" id="21071">
+	<game name="Dead or Alive Xtreme Beach Volleyball (Asia, Korea) (En,Ja)" id="21071">
 		<category>Games</category>
 		<serial>TC-007</serial>
-		<description>Dead or Alive Xtreme Beach Volleyball (Asia) (En,Ja)</description>
-		<rom name="Dead or Alive Xtreme Beach Volleyball (Asia) (En,Ja).iso" size="7825162240" crc="936acb1a" md5="79824bfca9ae98bdfd81e973cf0f49d0" sha1="e601e9913b0ed8a6e4c15b2b41a810da263c1a2c"/>
+		<description>Dead or Alive Xtreme Beach Volleyball (Asia, Korea) (En,Ja)</description>
+		<rom name="Dead or Alive Xtreme Beach Volleyball (Asia, Korea) (En,Ja).iso" size="7825162240" crc="936acb1a" md5="79824bfca9ae98bdfd81e973cf0f49d0" sha1="e601e9913b0ed8a6e4c15b2b41a810da263c1a2c"/>
 	</game>
 	<game name="Dead or Alive Xtreme Beach Volleyball (Europe) (En,Ja,Fr,De,Es,It)" id="21489">
 		<category>Games</category>
@@ -4022,11 +4022,11 @@
 		<description>Fatal Frame (USA)</description>
 		<rom name="Fatal Frame (USA).iso" size="7825162240" crc="88cfa439" md5="5441600166b476795d60dbaab22832d3" sha1="661b64b2b113add3709d55e19bd3dfe91b25f12f"/>
 	</game>
-	<game name="Fatal Frame - Zero (Asia)" id="111851">
+	<game name="Fatal Frame - Zero (Asia, Korea)" id="111851">
 		<category>Games</category>
 		<serial>TC-004</serial>
-		<description>Fatal Frame: Zero (Asia)</description>
-		<rom name="Fatal Frame - Zero (Asia).iso" size="7825162240" crc="97a38301" md5="e2a1574b8178ba0a531d3918a8a533c5" sha1="ae4fc19fb947d016ba7c953eb37a689900aedc86"/>
+		<description>Fatal Frame: Zero (Asia, Korea)</description>
+		<rom name="Fatal Frame - Zero (Asia, Korea).iso" size="7825162240" crc="97a38301" md5="e2a1574b8178ba0a531d3918a8a533c5" sha1="ae4fc19fb947d016ba7c953eb37a689900aedc86"/>
 	</game>
 	<game name="Fatal Frame - Zero Special Edition (Japan)" id="56150">
 		<category>Games</category>
@@ -5021,7 +5021,7 @@
 	</game>
 	<game name="Grand Theft Auto - Vice City (USA) (Rev 1)" id="29348">
 		<category>Games</category>
-		<serial>TT-115, TT-015</serial>
+		<serial>TT-115</serial>
 		<version>Rev 1</version>
 		<description>Grand Theft Auto: Vice City (USA) (Rev 1)</description>
 		<rom name="Grand Theft Auto - Vice City (USA) (Rev 1).iso" size="7825162240" crc="47a47b2b" md5="065b847a51b6d97b810e5055216b1604" sha1="252440ea20b9208757e2f4fc715ba1d0a509fedf"/>
@@ -5664,11 +5664,11 @@
 		<description>House of the Dead III, The (USA)</description>
 		<rom name="House of the Dead III, The (USA).iso" size="7825162240" crc="1e983608" md5="911a416d747b35b8c48ec6bbae59b842" sha1="355feb0eb54793f5df34dddb65c81ba5efaaef5a"/>
 	</game>
-	<game name="Hulk (Asia)" id="23009">
+	<game name="Hulk (Asia, Korea)" id="23009">
 		<category>Games</category>
 		<serial>VU-017</serial>
-		<description>Hulk (Asia)</description>
-		<rom name="Hulk (Asia).iso" size="7825162240" crc="c1f5c265" md5="10dfb5c881ffdfd94cac0b80e7134a41" sha1="df599d09c96e45539972a90c72c50bf75dbd1a31"/>
+		<description>Hulk (Asia, Korea)</description>
+		<rom name="Hulk (Asia, Korea).iso" size="7825162240" crc="c1f5c265" md5="10dfb5c881ffdfd94cac0b80e7134a41" sha1="df599d09c96e45539972a90c72c50bf75dbd1a31"/>
 	</game>
 	<game name="Hulk (Europe) (En,Fr,De,Es,It)" id="15946">
 		<category>Games</category>
@@ -6988,11 +6988,11 @@
 		<description>Maximum Chase (USA)</description>
 		<rom name="Maximum Chase (USA).iso" size="7825162240" crc="6b815aeb" md5="ccc55cdf350cebe6b4385e5e09fc9ac3" sha1="4be9d7632cfca6bfd7a621a9933f0062b04c6556"/>
 	</game>
-	<game name="MechAssault (Asia)" id="59384">
+	<game name="MechAssault (Asia, Korea)" id="59384">
 		<category>Games</category>
 		<serial>MS-023</serial>
-		<description>MechAssault (Asia)</description>
-		<rom name="MechAssault (Asia).iso" size="7825162240" crc="8ec7f8cb" md5="c42afebce795463c49f0484fcf3dc7d8" sha1="4c55280503ffa3c6497f8eae53eb9562f0211513"/>
+		<description>MechAssault (Asia, Korea)</description>
+		<rom name="MechAssault (Asia, Korea).iso" size="7825162240" crc="8ec7f8cb" md5="c42afebce795463c49f0484fcf3dc7d8" sha1="4c55280503ffa3c6497f8eae53eb9562f0211513"/>
 	</game>
 	<game name="MechAssault (Japan) (Demo)" id="21263">
 		<category>Demos</category>
@@ -7073,11 +7073,11 @@
 		<description>Medal of Honor: European Assault (USA)</description>
 		<rom name="Medal of Honor - European Assault (USA).iso" size="7825162240" crc="a825ece6" md5="9a6c5082d4572c4c6413ef42046437b5" sha1="b2cbfa616aaeef52520e175b4731ce6f2a551615"/>
 	</game>
-	<game name="Medal of Honor - Frontline (Asia)" id="23007">
+	<game name="Medal of Honor - Frontline (Asia, Korea)" id="23007">
 		<category>Games</category>
 		<serial>EA-026</serial>
-		<description>Medal of Honor: Frontline (Asia)</description>
-		<rom name="Medal of Honor - Frontline (Asia).iso" size="7825162240" crc="1aebbf8f" md5="d7d230b5e60b0cbe0dfb9b38bc555f00" sha1="511de03fbd448e20e13fbf777ea18f10ebbb8d94"/>
+		<description>Medal of Honor: Frontline (Asia, Korea)</description>
+		<rom name="Medal of Honor - Frontline (Asia, Korea).iso" size="7825162240" crc="1aebbf8f" md5="d7d230b5e60b0cbe0dfb9b38bc555f00" sha1="511de03fbd448e20e13fbf777ea18f10ebbb8d94"/>
 	</game>
 	<game name="Medal of Honor - Frontline (Europe)" id="6008">
 		<category>Games</category>
@@ -7366,11 +7366,11 @@
 		<description>Midnight Club II (USA)</description>
 		<rom name="Midnight Club II (USA).iso" size="7825162240" crc="96a77693" md5="28e5bf15c84818184575ff20d6163a44" sha1="d53cd75a0ed72fc0b4e78306c4dac896759e96e3"/>
 	</game>
-	<game name="Midtown Madness 3 (Asia)" id="23006">
+	<game name="Midtown Madness 3 (Asia, Korea)" id="23006">
 		<category>Games</category>
 		<serial>MS-042</serial>
-		<description>Midtown Madness 3 (Asia)</description>
-		<rom name="Midtown Madness 3 (Asia).iso" size="7825162240" crc="7de85920" md5="a7e1d7b94a93d8c4f9d841f13bd5979e" sha1="49f0707b13bd29a3f671bb8be343d12d04fa6455"/>
+		<description>Midtown Madness 3 (Asia, Korea)</description>
+		<rom name="Midtown Madness 3 (Asia, Korea).iso" size="7825162240" crc="7de85920" md5="a7e1d7b94a93d8c4f9d841f13bd5979e" sha1="49f0707b13bd29a3f671bb8be343d12d04fa6455"/>
 	</game>
 	<game name="Midtown Madness 3 (Europe, Australia) (En,Fr,De,Es,It)" id="6012">
 		<category>Games</category>
@@ -7426,11 +7426,11 @@
 		<description>Mike Tyson Heavyweight Boxing (USA)</description>
 		<rom name="Mike Tyson Heavyweight Boxing (USA).iso" size="7825162240" crc="3ef814aa" md5="e7d1abf036298dd08fb1899acbc3ce1e" sha1="cb9a8c62c6970810e958b83b052b09da413e55d6"/>
 	</game>
-	<game name="Minority Report - Everybody Runs (Asia)" id="23005">
+	<game name="Minority Report - Everybody Runs (Asia, Korea)" id="23005">
 		<category>Games</category>
 		<serial>AV-020</serial>
-		<description>Minority Report: Everybody Runs (Asia)</description>
-		<rom name="Minority Report - Everybody Runs (Asia).iso" size="7825162240" crc="78c57347" md5="5b692e72047a3e47d6da8b2111ad4f2e" sha1="ca0a01bc3af51c420b6b65f692962e5dfb2b54cd"/>
+		<description>Minority Report: Everybody Runs (Asia, Korea)</description>
+		<rom name="Minority Report - Everybody Runs (Asia, Korea).iso" size="7825162240" crc="78c57347" md5="5b692e72047a3e47d6da8b2111ad4f2e" sha1="ca0a01bc3af51c420b6b65f692962e5dfb2b54cd"/>
 	</game>
 	<game name="Minority Report - Everybody Runs (Europe)" id="23875">
 		<category>Games</category>
@@ -7637,11 +7637,11 @@
 		<description>MotoGP: Ultimate Racing Technology 3 (USA, Europe) (En,Fr,De,Es)</description>
 		<rom name="MotoGP - Ultimate Racing Technology 3 (USA, Europe) (En,Fr,De,Es).iso" size="7825162240" crc="537d35b8" md5="5e0ae25a6a8fe29198dbd03a743a89ac" sha1="446f48167fe289f6485649c24623d32b99d64248"/>
 	</game>
-	<game name="MotoGP 2 (Asia) (En,Fr,De,Es,It)" id="22995">
+	<game name="MotoGP 2 (Asia, Korea) (En,Fr,De,Es,It)" id="22995">
 		<category>Games</category>
 		<serial>TQ-022</serial>
-		<description>MotoGP 2 (Asia) (En,Fr,De,Es,It)</description>
-		<rom name="MotoGP 2 (Asia) (En,Fr,De,Es,It).iso" size="7825162240" crc="6185c9e2" md5="be4f8cba415c08273fd3467e2c723f08" sha1="70c2d5ee3d54143a31ad4af66d1c3a18bb55c239"/>
+		<description>MotoGP 2 (Asia, Korea) (En,Fr,De,Es,It)</description>
+		<rom name="MotoGP 2 (Asia, Korea) (En,Fr,De,Es,It).iso" size="7825162240" crc="6185c9e2" md5="be4f8cba415c08273fd3467e2c723f08" sha1="70c2d5ee3d54143a31ad4af66d1c3a18bb55c239"/>
 	</game>
 	<game name="MotoGP 2 (Europe) (Demo)" id="117719">
 		<category>Demos</category>
@@ -8432,11 +8432,11 @@
 		<description>Need for Speed: Most Wanted: Black Edition (USA)</description>
 		<rom name="Need for Speed - Most Wanted - Black Edition (USA).iso" size="7825162240" crc="deb117ef" md5="4593a821a356e6bb9ed4b4a79773ad17" sha1="c4f3f2adee7a4f79052e62dfde2d147f9c7d52e9"/>
 	</game>
-	<game name="Need for Speed - Underground (Asia)" id="22990">
+	<game name="Need for Speed - Underground (Asia, Korea)" id="22990">
 		<category>Games</category>
 		<serial>EA-071</serial>
-		<description>Need for Speed: Underground (Asia)</description>
-		<rom name="Need for Speed - Underground (Asia).iso" size="7825162240" crc="b5dba287" md5="2f56499940ab5eb6890d8da1067c5bef" sha1="4d91fe2371a9cef11502aa52d50310500aec6502"/>
+		<description>Need for Speed: Underground (Asia, Korea)</description>
+		<rom name="Need for Speed - Underground (Asia, Korea).iso" size="7825162240" crc="b5dba287" md5="2f56499940ab5eb6890d8da1067c5bef" sha1="4d91fe2371a9cef11502aa52d50310500aec6502"/>
 	</game>
 	<game name="Need for Speed - Underground (Europe) (En,Fr,De)" id="12340">
 		<category>Games</category>
@@ -8450,11 +8450,11 @@
 		<description>Need for Speed: Underground (USA)</description>
 		<rom name="Need for Speed - Underground (USA).iso" size="7825162240" crc="5c8c3569" md5="f3eec6ca8713af79c2325a0c314e85c2" sha1="cdec5a11f92e9eae1a9be92cedb369786479f1c3"/>
 	</game>
-	<game name="Need for Speed - Underground 2 (Asia)" id="22991">
+	<game name="Need for Speed - Underground 2 (Asia, Korea)" id="22991">
 		<category>Games</category>
 		<serial>EA-113</serial>
-		<description>Need for Speed: Underground 2 (Asia)</description>
-		<rom name="Need for Speed - Underground 2 (Asia).iso" size="7825162240" crc="1103c510" md5="d7cf135abb4012f4f7ecd47dc7de71e0" sha1="12acb3c430d8c97e8f30250d88ad33035b53fe00"/>
+		<description>Need for Speed: Underground 2 (Asia, Korea)</description>
+		<rom name="Need for Speed - Underground 2 (Asia, Korea).iso" size="7825162240" crc="1103c510" md5="d7cf135abb4012f4f7ecd47dc7de71e0" sha1="12acb3c430d8c97e8f30250d88ad33035b53fe00"/>
 	</game>
 	<game name="Need for Speed - Underground 2 (Europe) (En,Fr,De,It,Nl,Sv)" id="12193">
 		<category>Games</category>
@@ -10846,11 +10846,11 @@
 		<description>Project Gotham: World Street Racer (Japan)</description>
 		<rom name="Project Gotham - World Street Racer (Japan).iso" size="7825162240" crc="b9ed14ea" md5="fa4751dfe91225bc8cf3ab4c3217e1a4" sha1="fdca8086c5bcbf9542f218863d413b48ba77402a"/>
 	</game>
-	<game name="Project Gotham Racing (Asia)" id="22975">
+	<game name="Project Gotham Racing (Asia, Korea)" id="22975">
 		<category>Games</category>
 		<serial>MS-003</serial>
-		<description>Project Gotham Racing (Asia)</description>
-		<rom name="Project Gotham Racing (Asia).iso" size="7825162240" crc="8b633824" md5="69877cc8f128ec84fe616aed2d12bca2" sha1="95b9788eca5390a6246280095fc7756658f137e4"/>
+		<description>Project Gotham Racing (Asia, Korea)</description>
+		<rom name="Project Gotham Racing (Asia, Korea).iso" size="7825162240" crc="8b633824" md5="69877cc8f128ec84fe616aed2d12bca2" sha1="95b9788eca5390a6246280095fc7756658f137e4"/>
 	</game>
 	<game name="Project Gotham Racing (Europe) (En,Fr,De,Es,It) (Rev 1)" id="12614">
 		<category>Games</category>
@@ -11062,11 +11062,11 @@
 		<description>Racing Evoluzione (Europe) (En,Fr,De,Es,It)</description>
 		<rom name="Racing Evoluzione (Europe) (En,Fr,De,Es,It).iso" size="7825162240" crc="28bca8f9" md5="ecc65aac9d8465ea9aadcfe171b96a84" sha1="1a4ab7c5b75dbd1306bc08b05eeb6b9871da45ef"/>
 	</game>
-	<game name="RalliSport Challenge (Asia) (En,Fr,De,Es,It)" id="22976">
+	<game name="RalliSport Challenge (Asia, Korea) (En,Fr,De,Es,It)" id="22976">
 		<category>Games</category>
 		<serial>MS-015</serial>
-		<description>RalliSport Challenge (Asia) (En,Fr,De,Es,It)</description>
-		<rom name="RalliSport Challenge (Asia) (En,Fr,De,Es,It).iso" size="7825162240" crc="28a31f68" md5="f952bfe6f409d0cba823edd02d82ab84" sha1="e52b050adba83cea58095af5fa4ffae35860cb7c"/>
+		<description>RalliSport Challenge (Asia, Korea) (En,Fr,De,Es,It)</description>
+		<rom name="RalliSport Challenge (Asia, Korea) (En,Fr,De,Es,It).iso" size="7825162240" crc="28a31f68" md5="f952bfe6f409d0cba823edd02d82ab84" sha1="e52b050adba83cea58095af5fa4ffae35860cb7c"/>
 	</game>
 	<game name="RalliSport Challenge (Europe) (En,Fr,De,Es,It)" id="25989">
 		<category>Games</category>
@@ -11704,11 +11704,11 @@
 		<description>Secret Weapons over Normandy (USA)</description>
 		<rom name="Secret Weapons over Normandy (USA).iso" size="7825162240" crc="1c72c057" md5="23296f114eb90eacf961067d2b9866c8" sha1="bf5d4a7b9db9968144998fed06cb1c88702d02fa"/>
 	</game>
-	<game name="Sega GT 2002 &amp; JSRF - Jet Set Radio Future (Asia) (En,Ja)" id="114596">
+	<game name="Sega GT 2002 &amp; JSRF - Jet Set Radio Future (Asia, Korea) (En,Ja)" id="114596">
 		<category>Games</category>
 		<serial>MS-061</serial>
-		<description>Sega GT 2002 / JSRF: Jet Set Radio Future (Asia) (En,Ja)</description>
-		<rom name="Sega GT 2002 &amp; JSRF - Jet Set Radio Future (Asia) (En,Ja).iso" size="7825162240" crc="d0f583c1" md5="995ae5511c882814f6e16dc7261fac9c" sha1="bf59a763a0486889d1a7c030f352fb72292679e7"/>
+		<description>Sega GT 2002 / JSRF: Jet Set Radio Future (Asia, Korea) (En,Ja)</description>
+		<rom name="Sega GT 2002 &amp; JSRF - Jet Set Radio Future (Asia, Korea) (En,Ja).iso" size="7825162240" crc="d0f583c1" md5="995ae5511c882814f6e16dc7261fac9c" sha1="bf59a763a0486889d1a7c030f352fb72292679e7"/>
 	</game>
 	<game name="Sega GT 2002 &amp; JSRF - Jet Set Radio Future (Europe, Australia) (En,Fr,De,Es,It)" id="21992">
 		<category>Games</category>
@@ -13761,6 +13761,12 @@
 		<description>Tiger Woods PGA Tour 2005 (Europe) (En,Fr,De)</description>
 		<rom name="Tiger Woods PGA Tour 2005 (Europe) (En,Fr,De).iso" size="7825162240" crc="9eedac2e" md5="da64c3f5032a0139f0c6bb70594a4fe4" sha1="54b697f02706dcba3b40d392431e36fce571f48a"/>
 	</game>
+	<game name="Tiger Woods PGA Tour 2005 (Korea)" id="141424">
+		<category>Games</category>
+		<serial>EA-110</serial>
+		<description>Tiger Woods PGA Tour 2005 (Korea)</description>
+		<rom name="Tiger Woods PGA Tour 2005 (Korea).iso" size="7825162240" crc="87e4e608" md5="6ea910b8f20e671551ae2c18adc5b59b" sha1="66e7781c6d8bea85de0222acdd03c3c9b8dd9c54"/>
+	</game>
 	<game name="Tiger Woods PGA Tour 2005 (USA)" id="28538">
 		<category>Games</category>
 		<serial>EA-084</serial>
@@ -14200,11 +14206,11 @@
 		<description>Top Spin / Amped 2 (Canada)</description>
 		<rom name="Top Spin &amp; Amped 2 (Canada).iso" size="7825162240" crc="b3aa9846" md5="66d20c0149aa38d51592d6a0b72024d3" sha1="641c1b0620cdba06747df06207ddca58d9f4b7da"/>
 	</game>
-	<game name="Top Spin (Asia) (En,Fr,De)" id="74011">
+	<game name="Top Spin (Asia, Korea) (En,Fr,De)" id="74011">
 		<category>Games</category>
 		<serial>MS-053</serial>
-		<description>Top Spin (Asia) (En,Fr,De)</description>
-		<rom name="Top Spin (Asia) (En,Fr,De).iso" size="7825162240" crc="5cb2a99a" md5="3acc235a14de897b52e321145747bd09" sha1="015a7a9c397300a48fe3b90674d94570ed777d0b"/>
+		<description>Top Spin (Asia, Korea) (En,Fr,De)</description>
+		<rom name="Top Spin (Asia, Korea) (En,Fr,De).iso" size="7825162240" crc="5cb2a99a" md5="3acc235a14de897b52e321145747bd09" sha1="015a7a9c397300a48fe3b90674d94570ed777d0b"/>
 	</game>
 	<game name="Top Spin (Europe, Australia) (En,Fr,De)" id="6569">
 		<category>Games</category>
@@ -15788,14 +15794,12 @@
 	</game>
 	<game name="Xbox Live Arcade (USA) (En,Ja,Fr,De,Es,It,Pt,Zh,Ko)" id="43595">
 		<category>Applications</category>
-		<serial>MS-200</serial>
 		<description>Xbox Live Arcade (USA) (En,Ja,Fr,De,Es,It,Pt,Zh,Ko)</description>
 		<rom name="Xbox Live Arcade (USA) (En,Ja,Fr,De,Es,It,Pt,Zh,Ko).cue" size="117" crc="2c1b8d73" md5="1fc95ea01c7f376c99b60e366ec0552f" sha1="296f904dd90c2278cdc63c6a5109f149ca39e7a3"/>
 		<rom name="Xbox Live Arcade (USA) (En,Ja,Fr,De,Es,It,Pt,Zh,Ko).bin" size="763176960" crc="58682cc2" md5="91e38918169ff1219cc92bee504733f1" sha1="426f3916c1f69099f557115a8868ddcbd6947a39"/>
 	</game>
 	<game name="Xbox Live Arcade (USA) (En,Ja,Fr,De,Es,It,Pt,Zh,Ko) (Alt)" id="33228">
 		<category>Applications</category>
-		<serial>MS-200</serial>
 		<description>Xbox Live Arcade (USA) (En,Ja,Fr,De,Es,It,Pt,Zh,Ko) (Alt)</description>
 		<rom name="Xbox Live Arcade (USA) (En,Ja,Fr,De,Es,It,Pt,Zh,Ko) (Alt).cue" size="123" crc="5dcb4042" md5="ca63420ed255e84c29d0e8bb7e25688d" sha1="f351317407ab6657ac09bc73de15bae25414856a"/>
 		<rom name="Xbox Live Arcade (USA) (En,Ja,Fr,De,Es,It,Pt,Zh,Ko) (Alt).bin" size="763529760" crc="2a3c01d3" md5="2d10a6e4b1bb9d624fca28de9db877b4" sha1="d94fa6d8c90be0535a1bc067a6062675396ed3e0"/>
@@ -16117,11 +16121,11 @@
 		<description>Zan Kabuki (Japan)</description>
 		<rom name="Zan Kabuki (Japan).iso" size="7825162240" crc="02687341" md5="25cf9b81f2319c1c219bac7995d76654" sha1="05554ab9c95310b3d61424c306cbe46e1eb6d220"/>
 	</game>
-	<game name="Zapper (Asia)" id="94253">
+	<game name="Zapper (Asia, Korea)" id="94253">
 		<category>Games</category>
 		<serial>IG-018</serial>
-		<description>Zapper (Asia)</description>
-		<rom name="Zapper (Asia).iso" size="7825162240" crc="3528600d" md5="57bce1e73211d85369a40fa25b651a2c" sha1="cc42bf9c07396f43f1c1395c5ae11e1a5dc9b440"/>
+		<description>Zapper (Asia, Korea)</description>
+		<rom name="Zapper (Asia, Korea).iso" size="7825162240" crc="3528600d" md5="57bce1e73211d85369a40fa25b651a2c" sha1="cc42bf9c07396f43f1c1395c5ae11e1a5dc9b440"/>
 	</game>
 	<game name="Zapper (Europe) (En,Fr,De,Es,It)" id="25101">
 		<category>Games</category>
